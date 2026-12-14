@@ -62,7 +62,7 @@ Then add page sections from **[site-sections](https://bootform.github.io/site-se
 heroes, features, pricing, FAQs, footers and more, written to survive VitePress's own styles.
 
 **More frameworks land here over time** (Astro and React are next in line), each getting its own
-section once there's more than one template in it.
+section once there's more than one template in it. See [What's next](#whats-next).
 
 ## Mobile apps
 
@@ -82,7 +82,7 @@ none) you're building with.
 | **[form-styles](https://bootform.github.io/form-styles/)** | Live, copy-paste Tailwind styling for forms: input types, validation, error and success states, dark mode, and full sections that pair a form with a map or contact info. |
 | **[contact-form-recipes](https://github.com/BootForm/contact-form-recipes)** | Copy-paste forms for Astro, Hugo, Jekyll, Eleventy, Svelte and VitePress. Vanilla JS, React, Vue and Angular are already covered in the [docs site's framework guides](https://bootform.com/docs/framework-vanilla-js). |
 | **[site-sections](https://bootform.github.io/site-sections/)** | 27 copy-paste page sections (heroes, features, testimonials, pricing, FAQs, footers) with live previews at desktop and phone width, in Tailwind CSS v4. Built for VitePress, fine anywhere Tailwind runs. |
-| **[site-skills](https://github.com/BootForm/site-skills)** | A Claude Code plugin marketplace: `/vitepress:...` commands that start a site from one of the templates above and grow it (sections, new kinds of content, theme, icons), and `/bootform:...` commands that make its form work, with no account needed until you claim it. |
+| **[site-skills](https://github.com/BootForm/site-skills)** | A Claude Code plugin marketplace: `/vitepress:...` commands that start a site from one of the templates above and grow it (sections, new kinds of content, theme, icons), and `/bootform:...` commands that add a working form, style it, deal with spam, and show approved submissions on the page, with no account needed until you claim it. |
 
 ---
 
@@ -100,15 +100,52 @@ API key. It's on every plan, including Free. Setup is in the
 
 [![BootForm MCP connector](https://glama.ai/mcp/connectors/com.bootform/bootform/badges/score.svg)](https://glama.ai/mcp/connectors/com.bootform/bootform)
 
-## While you wait
+## The docs
 
-The BootForm documentation is already live and free to read, including framework guides for
+Everything BootForm does is written up at **[bootform.com/docs](https://bootform.com/docs/)**, free
+to read, including framework guides for
 [vanilla JS](https://bootform.com/docs/framework-vanilla-js),
 [React](https://bootform.com/docs/framework-react),
-[Vue](https://bootform.com/docs/framework-vue) and
-[Angular](https://bootform.com/docs/framework-angular):
+[Next.js](https://bootform.com/docs/framework-nextjs),
+[Vue](https://bootform.com/docs/framework-vue),
+[Angular](https://bootform.com/docs/framework-angular),
+[Astro](https://bootform.com/docs/framework-astro),
+[Hugo](https://bootform.com/docs/framework-hugo),
+[Jekyll](https://bootform.com/docs/framework-jekyll) and
+[Eleventy](https://bootform.com/docs/framework-eleventy).
 
-### 📖 **[bootform.com/docs](https://bootform.com/docs/)**
+---
+
+## 2026 in one page
+
+This org opened on 19 September 2026. Since then:
+
+- **12 repos**: three plain HTML templates, four VitePress templates, a gallery of 27 page
+  sections, a form styling gallery, form recipes for six frameworks, a feedback screen for Android
+  and Flutter apps, and a plugin marketplace.
+- **12 Claude Code skills** in [site-skills](https://github.com/BootForm/site-skills): eight that
+  build and grow a VitePress site, four that make its form work.
+- **An MCP server** your agent can use to create and manage forms after one browser sign-in, with no
+  API key, on every plan.
+- **Zapier and Make apps**, so a submission can start any workflow those two can run
+  ([Zapier](https://bootform.com/docs/zapier), [Make](https://bootform.com/docs/make)).
+- **Fixes that came from building these.** One example: a form with no file field was being
+  refused when sent as `multipart/form-data`. Found while testing `multi-step-form`, it was fixed
+  in BootForm itself rather than worked around in every template.
+
+## What's next
+
+- **A second framework.** Astro and React versions of the landing page and portfolio shapes, once
+  the VitePress templates show which shapes people actually use.
+- **SwiftUI for in-app-feedback**, as soon as it can be built and run on a real Mac. React Native,
+  .NET MAUI or WinUI when someone opens an issue asking for it.
+- **More site shapes** in the plain HTML and VitePress families, picked the same way.
+
+Want something that isn't on this list? Open an issue on the repo closest to it.
+
+## Like it?
+
+If one of these saved you an afternoon, a star on that repo helps the next person find it.
 
 ## Who's behind this
 
